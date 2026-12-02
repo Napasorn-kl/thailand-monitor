@@ -1,18 +1,22 @@
 {
-  "updated_at": "2026-12-01T07:26:32.227880+00:00",
-  "composite_score": 58,
-  "overall_risk": "Medium",
+  "updated_at": "2026-12-02T06:19:49.762762+00:00",
+  "composite_score": 70,
+  "overall_risk": "High",
   "materials": {
     "sugar": {
-      "price": 17.94,
+      "price": 20.22,
       "unit": "cents per pound",
-      "change_pct": 21.1,
+      "change_pct": 20.2,
       "risk_level": "Critical",
       "risk_score": 85,
       "history": [
         {
+          "date": "2026-10-01",
+          "value": 20.2186363636
+        },
+        {
           "date": "2026-09-01",
-          "value": 17.93714285714286
+          "value": 17.9231818182
         },
         {
           "date": "2026-08-01",
@@ -53,23 +57,23 @@
         {
           "date": "2025-11-01",
           "value": 14.623
-        },
-        {
-          "date": "2025-10-01",
-          "value": 15.55869565217391
         }
       ]
     },
     "aluminum": {
-      "price": 3283.05,
+      "price": 3060.88,
       "unit": "dollar per metric ton",
-      "change_pct": 4.0,
-      "risk_level": "Low",
-      "risk_score": 30,
+      "change_pct": -5.8,
+      "risk_level": "Medium",
+      "risk_score": 55,
       "history": [
         {
+          "date": "2026-10-01",
+          "value": 3060.8809090909
+        },
+        {
           "date": "2026-09-01",
-          "value": 3283.054285714286
+          "value": 3277.4281818182
         },
         {
           "date": "2026-08-01",
@@ -110,18 +114,14 @@
         {
           "date": "2025-11-01",
           "value": 2819.0615
-        },
-        {
-          "date": "2025-10-01",
-          "value": 2793.086956521739
         }
       ]
     },
     "crude_oil": null
   },
   "weather": {
-    "temp": 32.81,
-    "humidity": 54,
+    "temp": 34.41,
+    "humidity": 47,
     "condition": "Clouds",
     "drought_risk": "Medium"
   }
