@@ -1,83 +1,137 @@
 [
   {
-    "source_name": "bloombergbusiness",
+    "source_name": "bangkokbiznews",
     "page_id": "",
-    "post_text": "Trump will reportedly soon sign a bill that will restrict China’s ability to access AI chips despite his misgivings",
-    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid02pdhyX3HwwWjBQ8frHGVsGdhGgMmw3bnFU6Jd6JKuNAYAMH4myQ3RHLv37xbn756ol",
-    "timestamp": "2026-12-24T22:30:13+00:00",
-    "image_url": null,
+    "post_text": "พักเที่ยงเป็นเรื่องฟุ่มเฟือย? พนักงานยอมอดข้าวมื้อกลางวัน เพราะอาหารแพง-งานรัดตัว\n.\nนาฬิกาบอกเที่ยง ท้องเริ่มร้อง แต่พอเปิดดูราคาอาหาร แล้วหันไปเจองานกองโตกับประชุมที่รออยู่ หลายคนก็บอกตัวเองว่า “ไม่เป็นไร กาแฟอีกแก้วคงพอแล้วเที่ยงนี้”\n.\nเรื่องนี้เกิดขึ้นจริงในสังคมพนักงานออฟฟิศชาวอเมริกัน ยืนยันจากผลสำรวจพนักงานประจำในสหรัฐฯ พบว่า 54% ของพนักงาน ยอมอดมื้อกลางวันอย่างน้อยสัปดาห์ละครั้ง ส่วนอีกหลายคนก็รัดเข็มขัดกันสุดตัว ทั้งเลือกเมนูถูกลง ล่าคูปองส่วนลด หรือหิ้วข้าวกล่องไปจากบ้าน\n.\nตัวการที่บีบบ",
+    "post_url": "https://www.facebook.com/bangkokbiznews/posts/pfbid0zsbLgNSXrFQLGFzLgEcZtEZKfwbdwfBXsdQJJ8CtjznhtYr52g1aXVHxRLybBVBel",
+    "timestamp": "2026-12-25T05:00:28+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=1695264662639113&set=a.605386548293602",
     "category": "ธุรกิจ"
   },
   {
     "source_name": "bloombergbusiness",
     "page_id": "",
-    "post_text": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency’s long-term security.",
-    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid02VVayJvQs4rwRhc41Lgk7HrNj1Ry18BAVXJfKe5J4eaBxZTTk6SRJGC2N1XMt693ul",
-    "timestamp": "2026-12-24T22:15:06+00:00",
+    "post_text": "The 20 richest families in the world offer a counterpoint to surging AI riches.",
+    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid0gp3ppP2JvgBpcvBhsauyDGMbxggasGUomXVDNxnCY63opPKV8wTaVViKLacgUM5Hl",
+    "timestamp": "2026-12-25T05:00:06+00:00",
+    "image_url": null,
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "thestandardwealth",
+    "page_id": "",
+    "post_text": "ภัยไซเบอร์ลามโรงแรมไทย! กระทบท่องเที่ยวแค่ไหน รับมืออย่างไร?\n\n┌──────────────┐\n     ▶ ชมคลิปได้ที่ลิงก์ในคอมเมนต์\n└──────────────┘\n\nการโจมตีทางไซเบอร์ลามหนัก ธุรกิจโรงแรมโดนแฮกเกอร์เรียกค่าไถ่ เสี่ยงกระทบรุนแรงแค่ไหน พูดคุยกับ ภูมิกิตติ์ รักแต่งาม รองประธานสภาอุตสาหกรรมท่องเที่ยวแห่งประเทศไทย (TCT)\n\nติดตามรายการ Morning Wealth ทุกวันจันทร์-ศุกร์ เวลา 07.00-08.00 น. ทาง Facebook และ YouTube ของ THE STANDARD WEALTH \n\n#ภัยไซเบอร์ #โรงแรมไทย #แฮกเกอร์ #ท่องเที่ยวไทย #TheStandardWealth",
+    "post_url": "https://www.facebook.com/thestandardwealth/posts/pfbid0344V2s2fiJjWQ4SijFdhuVtW8NzsbxKvfVCMqt7gopXeRd7FRBZN3NgQdvDjA7zRQl",
+    "timestamp": "2026-12-25T04:46:42+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=2079501043330567&set=a.947319763215373",
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "bangkokbiznews",
+    "page_id": "",
+    "post_text": "ส่งออก พ.ย. พุ่ง 29.7% สูงสุดรอบ 65 เดือน รับกระแส AI ดันอิเล็กทรอนิกส์โตแรง พาณิชย์เผย 11 เดือนขยายตัว 21.3% ตลาดหลักบวกครบทุกแห่ง สหรัฐฯ ทะยานเฉียด 50% จับตาปิดช่องแคบฮอร์มุซ-มาตรการภาษีสหรัฐฯ ฉุดปี 70\n#กรุงเทพธุรกิจ",
+    "post_url": "https://www.facebook.com/bangkokbiznews/posts/pfbid0PMEagqcRECximpsyEuwcVY3irA7Nw5CsoDTCgT1bVRqvPS3azBc2p6UR77BHFPdMl",
+    "timestamp": "2026-12-25T04:12:51+00:00",
     "image_url": null,
     "category": "ธุรกิจ"
   },
   {
     "source_name": "bangkokbiznews",
     "page_id": "",
-    "post_text": "#ข่าวหน้าหนึ่งกรุงเทพธุรกิจ ฉบับวันที่ 25 ธันวาคม 2569\n.\n🗞️หนังสือพิมพ์กรุงเทพธุรกิจรูปแบบดิจิทัล พร้อมเสิร์ฟแล้ว ทุกที่ทุกเวลา\n.\nสามารถสมัครสมาชิกด้วยตัวเองได้ที่\n👉https://inews.bangkokbiznews.com/\n.\nหรือสอบถามเพิ่มเติม ติดต่อฝ่ายสมาชิก โทร. 02-3383000 , Line ID : sub3770\nEmail : sub@nationgroup.com\n.\n.\n#กรุงเทพธุรกิจ #InsightforOpportunities",
-    "post_url": "https://www.facebook.com/bangkokbiznews/posts/pfbid02rudeWdNba8rtRTXeYW4dZYqvMg93TvgdmgrNtm8aNeZCHDsemTEZiMXbhGbpeuFLl",
-    "timestamp": "2026-12-24T22:05:03+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=1695567205942192&set=a.605386548293602",
+    "post_text": "SK Hynix เงินสดล้นมือ พลิกบท 'คนผลิตชิป' เป็น 'นักช้อปหุ้นกู้' | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nยักษ์ใหญ่ชิปหน่วยความจำเกาหลีใต้อย่าง SK Hynix เดินหมากใช้กระแสเงินสดระดับประวัติการณ์จากความต้องการชิป HBM ผันตัวเข้าสู่บทบาทผู้เล่นฝั่งซื้อรายใหญ่ในตลาดหุ้นกู้ภาคเอกชนในประเทศ เพื่อกระจายการลงทุนออกนอกเหนือจากพันธบัตรรัฐบาลและเงินฝากธนาคาร\n.\nAnnouncer | กานต์ชนก พรรัตนวิสัย และ ไอลดา พิศสุวรรณ\n.\n.\n#SKHynix #ชิปHBM #ชิปAI #ตลาดหุ้นกู้ #เกาหลีใต้ #SamsungElectronics #ตราสารหนี้ #ADR #เศรษฐกิจโลก #",
+    "post_url": "https://www.facebook.com/reel/1027338010445390/",
+    "timestamp": "2026-12-25T04:00:42+00:00",
+    "image_url": "https://www.facebook.com/reel/1027338010445390/",
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "longtunman",
+    "page_id": "",
+    "post_text": "TRUE จะโตขึ้นกว่านี้อย่างไร ธุรกิจ Telecom ไทยใกล้ถึงทางตัน ? | THE BRIEFCASE \n\nTrue พลิกทำกำไร หลังควบรวมกิจการกับ Dtac \nปี 2567 ขาดทุน 10,965 ล้านบาท \nปี 2568 กำไรสุทธิ 9,240 ล้านบาท\nงบ 9 เดือนปี 2569 กำไรสุทธิขยับสู่ 19,812 ล้านบาท \n\nอะไรคือกลยุทธ์สำคัญที่ทำให้ True กลับมาทำกำไรได้ ?\nการขยับเข้าสู่ธุรกิจ Data Center ของ True IDC \nจะเพิ่มโอกาสทางธุรกิจมากแค่ไหน ? \n\nแล้วแม่ทัพคนใหม่ของทรู อย่างคุณ Sigve Brekke​ Group CEO ผู้บริหารที่มีประสบการณ์ในธุรกิจโทรคมนาคมมาอย่างยาวนาน กำลังจะเปลี่ยนภาพธุ",
+    "post_url": "https://www.facebook.com/reel/4507795092776046/",
+    "timestamp": "2026-12-25T04:00:15+00:00",
+    "image_url": "https://www.facebook.com/reel/4507795092776046/",
     "category": "ธุรกิจ"
   },
   {
     "source_name": "bloombergbusiness",
     "page_id": "",
-    "post_text": "Trump quietly issued a memorandum after signing the farm bill, overriding a change in the legislation that would have given the EPA an additional five years to review certain pesticides",
-    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid02anU2zRDZnNkQ8depypXWowUTSCBd3L64Uvhj7uTNHuYibRtdV8rEFdVTWcigw9oRl",
-    "timestamp": "2026-12-24T22:00:28+00:00",
+    "post_text": "Meta was ordered to halt sales of its smart glasses in the Netherlands after a Dutch court ruled that their discreet design made it too easy to film people unnoticed, violating their right to privacy.",
+    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid02iGMjSP94Mk6wZdkXw4sCdZtGf4mzVrdQQnpWsqod1ZYNc7qf4G247DvnGxXesbHcl",
+    "timestamp": "2026-12-25T04:00:09+00:00",
     "image_url": null,
     "category": "ธุรกิจ"
   },
   {
-    "source_name": "bangkokbiznews",
+    "source_name": "thestandardwealth",
     "page_id": "",
-    "post_text": "Nissan ฟื้นดีลควบ Honda จีบไฮบริด Toyota สู้ศึก BYD | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nหุ้น Nissan Motor พุ่งแรงเกิน 14% เช้าวันที่ 24 ธ.ค. รับกระแสข่าว Honda - Nissan รื้อดีลควบรวม รวมถึงเผยว่านิสสันกำลังหารือขอจัดหาระบบขับเคลื่อนไฮบริดจาก ‘Toyota’ ท่ามกลางการรุกหนักของ BYD ในตลาดโลก\n.\nAnnouncer | กานต์ชนก พรรัตนวิสัย และ ไอลดา พิศสุวรรณ\n.\n.\n#Nissan #Honda #Toyota #BYD #ยานยนต์ญี่ปุ่น #ควบรวมกิจการ #รถยนต์ไฮบริด #หุ้นนิสสัน #ข่าวเศรษฐกิจ #กรุงเทพธุรกิจINSIGHT",
-    "post_url": "https://www.facebook.com/reel/1204215345894509/",
-    "timestamp": "2026-12-24T21:01:06+00:00",
-    "image_url": "https://www.facebook.com/reel/1204215345894509/",
+    "post_text": "เผาจริงหลบไปของจริงมาแล้ว กติกาการแข่งขันในปี 2027 ถูกเขียนขึ้นใหม่ ธุรกิจไทยเผชิญบททดสอบพร้อมกันในทุกมิติ ทั้งพฤติกรรมผู้บริโภคที่เปลี่ยนไปตามภาวะ K-shaped ไม่เว้นแม้แต่แรงกระแทกจากสงครามการค้าและต้นทุนพลังงาน ไปจนถึงคลื่นลูกใหญ่ AI และทุนข้ามชาติที่เข้ามาท้าทายผู้เล่นเดิม\n\nเพื่อมองให้ออกว่าอะไรคือ ‘โอกาส’ และอะไรคือ ‘กับดัก’ THE STANDARD WEALTH ได้รวบรวมเข็มทิศทางธุรกิจจากผู้บริหารแถวหน้าของเมืองไทย ที่จะมาเปิดเผยกลยุทธ์การเอาตัวรอดในวันที่การเติบโตอาจไม่สำคัญเท่าความแข็งแรงของกำไรที่แท้จริง\n\n",
+    "post_url": "https://www.facebook.com/thestandardwealth/posts/pfbid02dmM3yExoPgZQAuYzhjgR1dKuaxsoe2XsHyoUfkLCRb6sMesU8Sef6nkhg9XypVCul",
+    "timestamp": "2026-12-25T03:51:04+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=2079440626669942&set=a.947319763215373",
     "category": "ธุรกิจ"
   },
   {
-    "source_name": "bangkokbiznews",
+    "source_name": "brandbuffet",
     "page_id": "",
-    "post_text": "ยุโรปเตือนภัย ARTEX AI โจมตีไซเบอร์อัตโนมัติ วันหยุดก็ไม่พัก | Highlights กรุงเทพธุรกิจ INSIGHT\n.\nยุโรปเตือนภัยอาชญากรรมไซเบอร์กำลังเกิดการเปลี่ยนแปลงครั้งสำคัญ หลัง AI ระบบ ARTEX กลายเป็นเครื่องมือสำคัญของแฮกเกอร์ในการโจมตีอัตโนมัติเกือบทั้งหมดตั้งแต่ต้นจนจบ และสามารถเจาะระบบ–ขโมยข้อมูลได้หลายพันคำสั่งในไม่กี่ชั่วโมงไม่เว้นวันหยุด ขณะที่มาตรการพื้นฐานอย่างเดียวมักไม่เพียงพออีกต่อไป\n.\nAnnouncer | กานต์ชนก พรรัตนวิสัย และ ไอลดา พิศสุวรรณ\n.\n#ARTEX #CERTEU #ภัยไซเบอร์ #AIโจมตีไซเบอร์ #เอเจนต์AI #กร",
-    "post_url": "https://www.facebook.com/reel/1140339062155138/",
-    "timestamp": "2026-12-24T20:00:37+00:00",
-    "image_url": "https://www.facebook.com/reel/1140339062155138/",
+    "post_text": "จรีพร จารุกรสกุล  ซีอีโอแห่ง WHA  ชี้เศรษฐกิจปี 2027  \n\n\"ไม่ง่าย..แต่มีโอกาส\" ในวิกฤติทั่วโลก \n\nแนะธุรกิจไทยเร่งสร้าง “คนเก่งดิจิทัลและเทคโนโลยี”  \n\nและ ข้อแนะนำต่างๆในการอยู่รอดในปีหน้า \n\nอ่านต่อทั้งหมด....\nhttps://www.brandbuffet.in.th/2026/12/wha-2027-opportunities-business/",
+    "post_url": "https://www.facebook.com/brandbuffet/posts/pfbid03VwbAKCJMbn4DbrZVHCfVCDMa4WWPBbKRW8Ya7PTskCT1XhyRxwK2sq3W5eY9eJQl",
+    "timestamp": "2026-12-25T03:45:02+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=1681024574053272&set=a.634938265328580",
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "longtunman",
+    "page_id": "",
+    "post_text": "ทำไม Coca-Cola ไม่จดสิทธิบัตรสูตรโค้ก แต่เลือกเก็บไว้ในตู้เซฟแทน /โดย ลงทุนแมน \nอาวุธลับของ Coca-Cola อย่างสูตรเครื่องดื่มโค้กนั้น ไม่เคยถูกจดสิทธิบัตรเลย\n\nแต่กลับเก็บสูตรลับที่ว่านี้ไว้ ในตู้เซฟที่มีการป้องกันอย่างแน่นหนา ในพิพิธภัณฑ์ World of Coca-Cola เมืองแอตแลนตา \n\nถ้าจุดประสงค์ คือการป้องกันไม่ให้คู่แข่งมาเลียนแบบ\nทำไม Coca-Cola ถึงไม่เลือกวิธีที่ดูปลอดภัยกว่า อย่างการไปจดสิทธิบัตรให้จบ ๆ ไป\n\nเบื้องหลังการตัดสินใจ ที่อาจดูไม่สมเหตุสมผลนี้\nไม่ใช่แค่เรื่องของการเก็บความลับ แต่เป็นกลยุทธ์ทางธ",
+    "post_url": "https://www.facebook.com/longtunman/posts/pfbid0Ma2kW5kJ5diU6KGztpUv958cCUWHZHSsTQCLjp9zgZ3w3nYKnNeEdDVrLaLX2nJ3l",
+    "timestamp": "2026-12-25T03:30:00+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=1737937901036541&set=a.743898923773782",
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "bloombergbusiness",
+    "page_id": "",
+    "post_text": "SoftBank founder Masayoshi Son joined US Commerce Secretary Howard Lutnick in March to break ground on a gargantuan $500 billion Ohio data center. Nine months later, cracks are appearing in its financing, threatening momentum. bloom.bg/4jZ3LFd\n\n📷: Brian Kaiser/Bloomberg",
+    "post_url": "https://www.facebook.com/bloombergbusiness/posts/pfbid02GytJaCCU3kwLxaUdbWefRfJwk8jFSXpV6Zdv2ws2FDRhDpB3P3W45UfqpwEvdJ4Zl",
+    "timestamp": "2026-12-25T03:19:36+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=1602748001711287&set=a.144616520857783",
+    "category": "ธุรกิจ"
+  },
+  {
+    "source_name": "brandbuffet",
+    "page_id": "",
+    "post_text": "ปิดตำนาน\n“เดอะมอลล์โคราช” \nเจรจาไม่เป็นผล\nแม่ทัพใหญ่เดอะมอลล์  \nประกาศปิดอย่างเป็นทางการ \nให้บริการวันสุดท้าย 19 ม.ค.70\n#BrandBuffet",
+    "post_url": "https://www.facebook.com/brandbuffet/posts/pfbid02o5ic63Pey2Cb3KHTcfjVDNBFHtbnhjWs4EfWkrc4L1jeAjPRkfFTZ5L5rnJiQnRxl",
+    "timestamp": "2026-12-25T02:44:18+00:00",
+    "image_url": null,
     "category": "ธุรกิจ"
   },
   {
     "source_name": "thestandardwealth",
     "page_id": "",
-    "post_text": "วิกฤตไซเบอร์ไทยพุ่งเกินค่าเฉลี่ยโลก โรงแรมผวาล่มปีใหม่-ฟินเทคปิดระบบหนี | Morning Wealth 25 ธ.ค. 69 \n\nฝากคำถามได้ที่นี่\nเกาะติดสถานการณ์ ภัยไซเบอร์เขย่าธุรกิจไทย โรงแรมหวั่นระบบจองปีใหม่ล่ม กูรูภาคการเงินแฉ ‘ไร้เจ้าภาพ’ จนต้องถอยกลับยุคแอนะล็อก รายละเอียดเป็นอย่างไร \n\nการโจมตีทางไซเบอร์ลามหนัก ธุรกิจโรงแรมโดนแฮกเกอร์เรียกค่าไถ่ เสี่ยงกระทบรุนแรงแค่ไหน พูดคุยกับ ภูมิกิตติ์ รักแต่งาม รองประธานสภาอุตสาหกรรมท่องเที่ยวแห่งประเทศไทย (TCT)\n\n#ภัยไซเบอร์ #ธุรกิจโรงแรม #ความปลอดภัยทางไซเบอร์ #TheStandardW",
-    "post_url": "https://www.facebook.com/thestandardwealth/posts/pfbid0Sv5WHTSTica5PsAnCjUt2qmfcr2usW5y9ZrRXG1b74kYvT3z5BxmU7HXDgmS5Mn7l",
-    "timestamp": "2026-12-24T15:04:37+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=2078759593404712&set=a.947319763215373",
+    "post_text": "ปิดตำนาน 26 ปี ‘เดอะมอลล์ โคราช’ \nเดอะมอลล์ กรุ๊ป แจ้งยุติดำเนินงาน  หลังไม่สามารถบรรลุข้อตกลงใช้พื้นที่ระยะยาว โดยจะเปิดบริการถึง 19 ม.ค. 2570 นี้\n#ThestandardWealth",
+    "post_url": "https://www.facebook.com/thestandardwealth/posts/pfbid0VphVLNkV7zV4UvsDTYpNQ5UH8qzyWLjVNxsJ3sctmpqni5s5JoAk4MYi1LKaPPxql",
+    "timestamp": "2026-12-25T02:43:13+00:00",
+    "image_url": null,
     "category": "ธุรกิจ"
   },
   {
-    "source_name": "thestandardwealth",
+    "source_name": "forbes.thailand",
     "page_id": "",
-    "post_text": "กรมศุลกากรเปิดสถิติ จับกุมขยะพิษ สูงสุดในรอบ 3 ปี #thestandardwealth #ขยะ #ขยะพิษ",
-    "post_url": "https://www.facebook.com/reel/1895265341660806/",
-    "timestamp": "2026-12-24T14:51:15+00:00",
-    "image_url": "https://www.facebook.com/reel/1895265341660806/",
+    "post_text": "EUTON เพื่อสุขภาพและชีวิตที่ดีกว่า",
+    "post_url": "https://www.facebook.com/forbes.thailand/posts/3414323622044022:29441224205577500",
+    "timestamp": "2026-12-25T01:17:26+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=3414323622044022&set=a.109482292528188",
     "category": "ธุรกิจ"
   },
   {
-    "source_name": "thestandardwealth",
+    "source_name": "forbes.thailand",
     "page_id": "",
-    "post_text": "จากกลยุทธ์สู่การลงมือทำ เจาะลึกเบื้องหลังความยั่งยืนไทยเบฟ  | SDGs Shifters EP.9\n\n┌──────────────┐\n     ▶ ชมคลิปได้ที่ลิงก์ในคอมเมนต์\n└──────────────┘\n\nธุรกิจอาหารและเครื่องดื่มทั่วโลกกำลังเผชิญความท้าทายจากสภาพอากาศที่แปรปรวน การขาดแคลนน้ำ และความเสี่ยงในห่วงโซ่อุปทาน \n\nร่วมเจาะลึกกลยุทธ์ความยั่งยืนของไทยเบฟกับ คุณโสภณ ราชรักษา รองกรรมการผู้อำนวยการใหญ่ ผู้บริหารสูงสุด กลุ่มธุรกิจสุรา และผู้บริหารสูงสุด กลุ่มงานทรัพยากรบุคคลและสมรรถนะองค์กร บริษัท ไทยเบฟเวอเรจ จำกัด (มหาชน) ผ่านโครงการบริหารจัด",
-    "post_url": "https://www.facebook.com/thestandardwealth/posts/pfbid02WTHQYHKvXvYzkP347Zr4C541TGJKBGxX8HKSgrTneSYQG8vqVceG8SxkUupQwoKfl",
-    "timestamp": "2026-12-24T11:00:09+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=2078510953429576&set=a.947319763215373",
+    "post_text": "Merry Christmas to EUTON family & friends 🎄🎊\nสุขสันต์วันคริสต์มาส 🎅 ขอให้เทศกาลแห่งความสุขนี้ เต็มไปด้วยรอยยิ้ม ความรัก ความอบอุ่น และเรื่องราวดี ๆ\n❤️ขอส่งความสุขและความปรารถนาดีถึงครอบครัว EUTON ทุกคน 🎉",
+    "post_url": "https://www.facebook.com/forbes.thailand/posts/pfbid0h4aGjLQLQ98fXW6EtnKJ7nSTJ9x3DARrDPQzLBGiJEeKQGbm9ZaxecbAAGHPEJYvl",
+    "timestamp": "2026-12-25T01:15:55+00:00",
+    "image_url": "https://www.facebook.com/photo/?fbid=4129809920495385&set=a.138315609644856",
     "category": "ธุรกิจ"
   },
   {
@@ -99,57 +153,12 @@
     "category": "ธุรกิจ"
   },
   {
-    "source_name": "brandbuffet",
-    "page_id": "",
-    "post_text": "เบื้องหลัง \"เอพี ไทยแลนด์\" ปีปิด 2569 คว้า 66 รางวัล ตอกย้ำผู้นำอสังหาฯ ไทย จากความเข้าใจชีวิตสู่มาตรฐานการอยู่อาศัย\n.\nท่ามกลางความท้าทายรอบด้าน \"เอพี ไทยแลนด์\" ผู้นำธุรกิจอสังหาริมทรัพย์ไทย ปิดปี 2569 ด้วยการคว้า 66 รางวัลจากสถาบันชั้นนำระดับโลก ภูมิภาค และระดับประเทศ ครอบคลุมหลากหลายมิติมากที่สุดในอุตสาหกรรมอสังหาฯ ไทย \n.\nถือเป็นบทพิสูจน์ถึงการรักษามาตรฐานเอพี ในการยกระดับคุณภาพการอยู่อาศัยของไทย ภายใต้แนวคิด “AP เราเห็นชีวิตคุณ” \n.\n#เปิดเบื้องหลัง 66 รางวัลแห่งปี \n.\nคุณรัชต์ชยุตม์ นันทโชติโสภ",
-    "post_url": "https://www.facebook.com/brandbuffet/posts/pfbid037xSVKarWwhitsEWRH3MTnfFzvTXTVZ46aTx4sSmDjUhkKFgcN2owu6nyQKHipXJMl",
-    "timestamp": "2026-12-24T08:07:44+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=1679985460823850&set=a.634938258661914",
-    "category": "ธุรกิจ"
-  },
-  {
-    "source_name": "longtunman",
-    "page_id": "",
-    "post_text": "ถอดโมเดลธุรกิจ LoafyCo จากร้านขนมปังเล็ก ๆ ที่ลาซาล สู่ยอดขายกว่า 1 ล้านชิ้น พร้อมเป้ารายได้ 500 ล้านบาท ใน 2 ปี / PR News\n\nในช่วงที่ผ่านมา เราคงได้เห็นเมนูขนมปังหลายชนิดกลายเป็นกระแสบนโซเชียลมีเดีย จนทำให้หลายคนยอมเดินทางไปต่อคิวเพื่อซื้อขนมปังเพียงไม่กี่ชิ้น\n\nหนึ่งในนั้นคือ Shio Pan หรือขนมปังเกลือ ที่มีส่วนทำให้ร้านขนมปังเล็ก ๆ บนดาดฟ้าย่านลาซาล อย่าง LoafyCo กลายเป็นแบรนด์ที่คนรู้จักในวงกว้าง\n\nจากร้านที่เริ่มต้นในปี 2023\n\nวันนี้ LoafyCo มียอดขายขนมปังสะสมกว่า 1 ล้านชิ้น และขยายมาแล้วทั้งหมด ",
-    "post_url": "https://www.facebook.com/longtunman/posts/pfbid02nLFbjP1MUXdfEew3QGxPeixXPMTcoXhw3y2bu6WYpexw52gBLHJx7M3mcLHFUtuAl",
-    "timestamp": "2026-12-24T05:00:32+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=1736398704523794&set=a.743898923773782",
-    "category": "ธุรกิจ"
-  },
-  {
-    "source_name": "brandbuffet",
-    "page_id": "",
-    "post_text": "‘กิติพงศ์ อุรพีพัฒนพงศ์’ เร่งปฏิรูปกฎหมายปลดล็อกตลาดทุน หนุนทางเลือกผู้เยาว์อายุ 18 ปี ลงทุนตลาดหุ้น  \n.\nนับตั้งแต่ศาสตราจารย์พิเศษ กิติพงศ์ อุรพีพัฒนพงศ์ เข้าดำรงตำแหน่งประธานกรรมการ ตลาดหลักทรัพย์แห่งประเทศไทย  (SET) เมื่อปี 2567 ถึงปัจจุบันเป็นวาระที่ 2 \n.\nมีบทบาทสำคัญในการผลักดันการพัฒนาตลาดทุนไทยให้โปร่งใส มีประสิทธิภาพและสามารถแข่งขันได้ในระดับสากล ผ่านการปรับปรุงกฎหมายและกฎเกณฑ์ การยกระดับมาตรการกำกับดูแล การเพิ่มโอกาสในการระดมทุนและการลงทุน \n. \nทิศทางการขับเคลื่อนตลาดทุนไทยและภารกิจสำคัญ",
-    "post_url": "https://www.facebook.com/brandbuffet/posts/pfbid0F4pVjJXqL6qVQWJf15r1f2bwe1ZsLHiqDK6W6qFaeaFF1C1PDr56hK9Wv97a88ffl",
-    "timestamp": "2026-12-24T04:26:10+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=1679805460841850&set=a.634938258661914",
-    "category": "ธุรกิจ"
-  },
-  {
-    "source_name": "longtunman",
-    "page_id": "",
-    "post_text": "มอเตอร์เวย์ M6 จุดเปลี่ยนครั้งสำคัญ ของโคราช ? /โดย ลงทุนแมน \nในวันที่ 25 ธันวาคมนี้ มอเตอร์เวย์ M6 จะเปิดให้ใช้งานเต็มรูปแบบเป็นครั้งแรก\n\nแต่มอเตอร์เวย์นี้ไม่ได้เปลี่ยนแค่การเดินทางไปนครราชสีมา หรือโคราชเท่านั้น\nเพราะหลังจากนี้อาจกลายเป็นจุดเปลี่ยนครั้งสำคัญ ที่ทำให้เศรษฐกิจโคราชไม่เหมือนเดิมอีกต่อไปด้วย\n\nมอเตอร์เวย์ M6 จะเปลี่ยนโคราชครั้งสำคัญอย่างไร ?\nลงทุนแมนจะเล่าให้ฟัง \n\nถ้ามองผิวเผิน มอเตอร์เวย์ M6 อาจทำให้การเดินทางในช่วงเทศกาลปีใหม่หรือสงกรานต์เร็วขึ้น จากเดิมที่ต้องเป็นคอขวดรถติดยาวก่อ",
-    "post_url": "https://www.facebook.com/longtunman/posts/pfbid02AKPbPiYxiATQ2efz2xfiTDG36V9HMhczBorxTE3uKLza52LG47FgDUJ11caYF9b8l",
-    "timestamp": "2026-12-24T03:30:00+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=1736617241168607&set=a.743898923773782",
-    "category": "ธุรกิจ"
-  },
-  {
     "source_name": "forbes.thailand",
     "page_id": "",
     "post_text": "🖤🤍พระผู้เสด็จสู่สวรรคาลัย🤍🖤\nน้อมแสดงความอาลัยถวายแด่พระพันปีหลวง\n\n๑๕-๑๙ ธันวาคม ๒๕๖๙ พระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง\n\nน้อมรำลึกในพระมหากรุณาธิคุณตราบนิรันดร์\nข้าพระพุทธเจ้า ผู้บริหารและพนักงาน บริษัท ยูตัน โฮม จำกัด",
     "post_url": "https://www.facebook.com/forbes.thailand/posts/pfbid02FXMeHL2uVWhGQXAxDfm2rh8urTWGbLsJrTVV8uNMeMX6rCwWmubfyX3oCj1umX3vl",
     "timestamp": "2026-12-16T01:36:51+00:00",
     "image_url": "https://www.facebook.com/photo/?fbid=4116323025177408&set=a.138315609644856",
-    "category": "ธุรกิจ"
-  },
-  {
-    "source_name": "forbes.thailand",
-    "page_id": "",
-    "post_text": "💛๕ ธันวาคม ๒๕๖๙\nน้อมรำลึกวันคล้ายวันพระบรมราชสมภพ พระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร \n💛วันชาติและวันพ่อแห่งชาติ\n\nข้าพระพุทธเจ้า\nผู้บริหารและพนักงาน บริษัท ยูตัน โฮม จำกัด",
-    "post_url": "https://www.facebook.com/forbes.thailand/posts/pfbid0cFm6RvZiGg7UWvEKReE5zkFKcGMv1Ytjep2Gms2CdDF2qNk4u4bS1GNaBQyzvZTkl",
-    "timestamp": "2026-12-05T06:35:56+00:00",
-    "image_url": "https://www.facebook.com/photo/?fbid=4099616630181381&set=a.534921226650957",
     "category": "ธุรกิจ"
   }
 ]
