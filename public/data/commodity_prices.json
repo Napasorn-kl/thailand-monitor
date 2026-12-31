@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:54:02.143429+00:00",
+  "updated_at": "2026-12-31T22:26:19.341939+00:00",
   "composite_score": 42,
   "overall_risk": "Low",
   "materials": {
@@ -120,8 +120,8 @@
     "crude_oil": null
   },
   "weather": {
-    "temp": 27.81,
-    "humidity": 63,
+    "temp": 26.3,
+    "humidity": 67,
     "condition": "Clear",
     "drought_risk": "Low"
   }
